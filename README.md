@@ -9,7 +9,7 @@ Tersedia dua cara pakai: **CLI** dan **bot Telegram**.
 
 ---
 
-## 0. Baca ini dulu (penting, bukan formalitas)
+## 0. For your Information
 
 - Memindai sistem tanpa izin bisa **pidana** — di Indonesia UU ITE Pasal 30,
   di AS CFAA, di UK Computer Misuse Act.
@@ -65,7 +65,6 @@ belajarnya dengan aman.
 Butuh **Python 3.9+** saja. Tidak perlu `pip install` apa pun.
 
 ```powershell
-cd "C:\Users\ALFI\Documents\Tugas Penting\1"
 
 # target lokal / lab (selalu boleh)
 python -m reconkit http://127.0.0.1:8080
@@ -424,37 +423,7 @@ jalankan `python selftest.py` untuk memastikan tidak ada yang rusak.
 
 ---
 
-## 9. Batasan tool ini (jujur)
-
-- **Bukan jaminan aman.** Tidak ada temuan otomatis bukan berarti situs aman.
-  Scanner hanya menemukan hal-hal yang sudah diketahui polanya.
-- Tidak menguji logika bisnis (mis. "bisa bayar Rp0?"), otorisasi per-user
-  (IDOR), atau celah di kode aplikasi.
-- Deteksi versi bisa salah (server sering menyembunyikan/memalsukan header).
-- Detail sertifikat hanya terbaca kalau chain-nya bisa diverifikasi; untuk
-  sertifikat rusak, tool tetap melaporkan masalahnya tapi tanpa tanggal.
-- Path check bisa false positive/negative tergantung cara server menjawab 404.
-  Selalu verifikasi manual sebelum melapor ke siapa pun.
-
----
-
-## 10. Roadmap belajar (urutan yang gua sarankan)
-
-1. **Pahami HTTP** — method, status, header, cookie. Coba `curl -v`.
-2. **Pasang lab lokal**: OWASP Juice Shop atau DVWA pakai Docker:
-   `docker run -p 3000:3000 bkimminich/juice-shop`
-3. **PortSwigger Web Security Academy** (gratis) — materi XSS, SQLi, CSRF,
-   access control, dengan lab yang legal untuk dieksploitasi.
-4. **Baca OWASP WSTG** — checklist resmi cara menguji aplikasi web.
-5. **Belajar baca kode** — cari pola `execute("... " + input)` (SQLi),
-   `innerHTML = ...` (XSS), `if (user.role == "admin")` yang lupa dicek di
-   server (IDOR).
-6. **Kalau mau bug bounty**: baca scope program dulu, ikuti aturannya,
-   laporkan lewat channel resmi. Scope itu hukumnya.
-
----
-
-## 11. Troubleshooting
+## 9. Troubleshooting
 
 | Gejala | Penyebab & solusi |
 | --- | --- |
@@ -474,7 +443,7 @@ jalankan `python selftest.py` untuk memastikan tidak ada yang rusak.
 
 ---
 
-## 12. Self-test
+## 10. Self-test
 
 ```powershell
 python selftest.py
