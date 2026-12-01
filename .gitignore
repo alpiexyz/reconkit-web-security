@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+_test_report.json
+_test_report.md
+laporan*.md
+laporan*.json
+reports/
+bot_state.json
+access.json
+.env
+*.zip
