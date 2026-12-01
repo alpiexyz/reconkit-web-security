@@ -449,6 +449,18 @@ jalankan `python selftest.py` untuk memastikan tidak ada yang rusak.
 python selftest.py
 ```
 
+---
+
+## 11. How to use
+
+```powershell
+git clone https://github.com/alpiexyz/reconkit-web-security.git
+cd reconkit-web-security
+Copy-Item .env.example .env
+notepad .env          # isi token + ID Telegram
+.\start_bot.ps1
+```
+
 Menguji parsing cookie, validasi target, scope guard, logika clickjacking,
 robots.txt, deteksi stack trace, open redirect, pemilihan host kanonik,
 konfigurasi bot, penyimpanan akses, dan generator laporan — tanpa koneksi jaringan.
